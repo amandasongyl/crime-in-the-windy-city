@@ -8,13 +8,27 @@ Crime in Chicago is said to have generally decreased over the years, placing it 
 
 Through this project, I seek to provide a better understanding of how long-term crime trends have changed in Chicago and how their distribution have differed across crime types and neighborhoods over the years.
 
-## Final Project
-{REQUIRED: an embedded screenshot of your final project}
+You may access the live page [here](https://amandasongyl.github.io/crime-in-the-windy-city/).
 
-You may access the live page via the following link: (add clickable link to screenshot?)
+<img src="milestones/final-screenshots/final-ss-1.png" width="800">
+<img src="milestones/final-screenshots/final-ss-2.png" width="800">
+<img src="milestones/final-screenshots/final-ss-3.png" width="800">
+<img src="milestones/final-screenshots/final-ss-4.png" width="800">
+
 
 ## Instructions to Obtain Data Files
-*[Optional -- these files should already be included in the repository]* 
+The following files are not included in this GitHub repository due to file size limits:
+1. raw-data/chicago_crimes_2001_20261106.csv
+2. clean-data/clean_chicago_crimes_data.csv
+3. clean-data/joined_crimes_nbhd.csv
+
+To obtain the raw Crimes dataset, refer to the following steps:
+1. Access the [Crimes - 2001 to Present](https://data.cityofchicago.org/Public-Safety/Crimes-2001-to-Present/ijzp-q8t2/about_data) page on Chicago Data Portal.
+2. Query the data on the page based on the following filters to reduce the size of the dataset for download:
+    - Filter for "Arrest" = True, and non-null "Latitude" and "Longitude"
+    - Drop the following columns: Case Number, Block, Primary Type, Description, Location Description, X Coordinate, Y Coordinate, Year, Updated On, Location
+3. Download the queried data as a CSV file. 
+4. Save the downloaded CSV file as `chicago_crimes_2001_20261106` in the `raw-data` folder.
 
 To regenerate the clean data files, run the following commands in order from the root directory:
 1. Process raw data files: `uv run python src/process_data.py`
