@@ -135,6 +135,10 @@ p {
   font-size: 14px;
   text-anchor: end;
 }
+.hover-circle {
+  r: 5px;
+  opacity: 0;
+}
 .legend-title {
   font-size: 14px;
   font-weight: bold;
@@ -259,7 +263,7 @@ p {
 }
 
 #sources {
-  margin: 0; /* Remove default bottom spacing from section tags */
+  margin: 0; /* Remove default bottom spacing */
   height: 100vh;
   display: flex;
   flex-direction: column;
